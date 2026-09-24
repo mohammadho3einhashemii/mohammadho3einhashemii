@@ -4,7 +4,11 @@
 
 ### AI Engineer • Computer Science Student
 
-<img src="https://i.imgur.com/lRkCVHm.gif" width="400" alt="coding animation" />
+<p align="center">
+  <img src="https://media1.tenor.com/m/T5B9VSyrk8gAAAAd/work.gif"
+       width="320"
+       alt="Work animation" />
+</p>
 
 </div>
 
@@ -33,8 +37,6 @@
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
 ![Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
 
 ### 🛠️ Development Tools
