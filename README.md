@@ -4,8 +4,9 @@
 
 ### AI Engineer • Computer Science Student
 
-<img src="https://i.imgur.com/lRkCVHm.gif" width="400" alt="coding animation" />
-
+<img src="./mad-office.gif"
+     width="400"
+     alt="Mad Office animation" />
 </div>
 
 ---
