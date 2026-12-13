@@ -26,65 +26,34 @@ My main areas of interest include:
 
 * Software Engineering and System Design
 
-# 🚀 Featured Projects
 
-## 🧠 Qwen Fine-Tuning
+## 🛠️ Tech Stack
 
-Fine-tuning Qwen2.5-1.5B-Instruct on a conversational cybersecurity dataset using LoRA and QLoRA.
+### 💻 Programming & Data
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-Tech: Python, PyTorch, Hugging Face, PEFT, Unsloth, TRL
+### 🧠 Machine Learning & Fine-Tuning
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Transformers](https://img.shields.io/badge/Hugging_Face_Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![PEFT](https://img.shields.io/badge/PEFT-5A45FF?style=for-the-badge)
+![LoRA / QLoRA](https://img.shields.io/badge/LoRA_/_QLoRA-8A2BE2?style=for-the-badge)
 
-## 🤖 AI Word Analysis Agent
+### 🤖 LLM & Agent Development
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6B4EFF?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-5B6DCD?style=for-the-badge)
 
-A local AI agent for analyzing Word documents, including text, tables, and images, using small language models and the MCP protocol.
-
-Tech: Python, LangChain, Ollama, Gemma 3
-
-## 🔧 Text-to-SQL Agent
-
-A local LLM-powered agent that converts natural language requests into SQL queries, validates them, and retrieves data from databases.
-
-Tech: Python, Ollama, Gemma 3, SQL, SQLite, Gradio
-
-## 📚 RAG Assistant
-
-A document-based question-answering system using Retrieval-Augmented Generation, embeddings, and vector search.
-
-Tech: Python, LangChain, Hugging Face, FAISS
-
-## 🌐 Federated Learning
-
-A Python-based Federated Learning simulation demonstrating distributed client-side training and server-side model aggregation.
-
-Tech: Python, PyTorch, Machine Learning
-
-# 🛠️ Tech Stack
-
-Programming & Data
-
-
-
-
-AI & Machine Learning
-
-
-
-
-
-LLM & AI Frameworks
-
-
-
-
-
-Backend & Infrastructure
-
-
-
-
-
-Development Tools
-
+### ⚙️ Backend, Databases & Infrastructure
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 
 # 🎯 Beyond AI
@@ -97,5 +66,12 @@ I enjoy exploring how AI models can be integrated into practical applications an
 
 ### 🤝 Let's Connect
 
-
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohammadhosein-hashemi-4a5376291/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/mohammadho3einhashemii">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
