@@ -16,15 +16,15 @@ I'm a Computer Science student with hands-on experience in AI Engineering and bu
 
 I'm interested in developing intelligent systems by combining Large Language Models, Machine Learning, and software engineering principles.
 
-My main areas of focus include:
+My main areas of interest include:
 
-LLM Engineering: RAG, AI Agents, Text-to-SQL, and local LLM applications.
+* Large Language Models (LLMs) and AI Agents
 
-Model Fine-Tuning: LoRA, QLoRA, and Parameter-Efficient Fine-Tuning (PEFT).
+* Retrieval-Augmented Generation (RAG) and Model Fine-Tuning
 
-AI Systems Development: Building AI applications, API integrations, and database-connected systems.
+* Machine Learning and Deep Learning
 
-Software Engineering: Modular architecture, system design, and maintainable applications.
+* Software Engineering and System Design
 
 # 🚀 Featured Projects
 
@@ -38,7 +38,7 @@ Tech: Python, PyTorch, Hugging Face, PEFT, Unsloth, TRL
 
 A local AI agent for analyzing Word documents, including text, tables, and images, using small language models and the MCP protocol.
 
-Tech: Python, LangChain, Ollama, Gemma 3, MCP
+Tech: Python, LangChain, Ollama, Gemma 3
 
 ## 🔧 Text-to-SQL Agent
 
@@ -83,8 +83,7 @@ Backend & Infrastructure
 
 
 
-Tools & Platforms
-
+Development Tools
 
 
 
