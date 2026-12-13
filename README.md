@@ -11,87 +11,92 @@
 
 ---
 
-## 🧠 About Me
+# 🧠 About Me
+I'm a Computer Science student with hands-on experience in AI Engineering and building LLM-powered applications.
 
-- 🤖 AI Engineer interested in **LLMs, NLP, RAG, Agentic AI and Machine Learning**
-- 🎓 Computer Science student
-- 🛠️ Building practical AI and software-engineering systems
-- ☁️ Exploring **Cloud Engineering**
+I'm interested in developing intelligent systems by combining Large Language Models, Machine Learning, and software engineering principles.
 
----
+My main areas of focus include:
 
-## 🚀 What I Work With
+LLM Engineering: RAG, AI Agents, Text-to-SQL, and local LLM applications.
 
-### 🤖 AI / Machine Learning
+Model Fine-Tuning: LoRA, QLoRA, and Parameter-Efficient Fine-Tuning (PEFT).
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
+AI Systems Development: Building AI applications, API integrations, and database-connected systems.
 
-### ⚙️ Backend / AI Infrastructure
+Software Engineering: Modular architecture, system design, and maintainable applications.
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
-![Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+# 🚀 Featured Projects
 
-### 🛠️ Development Tools
+## 🧠 Qwen Fine-Tuning
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+Fine-tuning Qwen2.5-1.5B-Instruct on a conversational cybersecurity dataset using LoRA and QLoRA.
 
----
+Tech: Python, PyTorch, Hugging Face, PEFT, Unsloth, TRL
 
-## 🔬 Current Interests
+## 🤖 AI Word Analysis Agent
 
-```text
-Artificial Intelligence
-├── Large Language Models
-├── NLP & RAG
-├── Agentic AI
-└── Fine-tuning / LoRA / QLoRA
+A local AI agent for analyzing Word documents, including text, tables, and images, using small language models and the MCP protocol.
 
-Engineering
-├── Cloud Engineering
-├── Automation
-└── Production AI Systems
-```
+Tech: Python, LangChain, Ollama, Gemma 3, MCP
 
----
+## 🔧 Text-to-SQL Agent
 
-## 📌 Featured Projects
+A local LLM-powered agent that converts natural language requests into SQL queries, validates them, and retrieves data from databases.
 
-- 🧠 **RAG & AI Assistants** — retrieval, vector search and LLM applications
-- 🔧 **LLM Fine-tuning** — LoRA, QLoRA, DoRA and parameter-efficient methods
-- ☁️ **AI Infrastructure** — building and deploying practical AI systems
+Tech: Python, Ollama, Gemma 3, SQL, SQLite, Gradio
 
----
+## 📚 RAG Assistant
 
-## 📊 GitHub Stats
+A document-based question-answering system using Retrieval-Augmented Generation, embeddings, and vector search.
+
+Tech: Python, LangChain, Hugging Face, FAISS
+
+## 🌐 Federated Learning
+
+A Python-based Federated Learning simulation demonstrating distributed client-side training and server-side model aggregation.
+
+Tech: Python, PyTorch, Machine Learning
+
+# 🛠️ Tech Stack
+
+Programming & Data
+
+
+
+
+AI & Machine Learning
+
+
+
+
+
+LLM & AI Frameworks
+
+
+
+
+
+Backend & Infrastructure
+
+
+
+
+
+Tools & Platforms
+
+
+
+
+# 🎯 Beyond AI
+
+I'm also interested in software design principles, system architecture, data engineering, and building reliable and maintainable software systems.
+
+I enjoy exploring how AI models can be integrated into practical applications and existing software infrastructure.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mohammadho3einhashemii&show_icons=true&hide_border=true&count_private=true" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammadho3einhashemii&layout=compact&hide_border=true" height="170" />
+### 🤝 Let's Connect
 
-</div>
 
----
 
-<div align="center">
-
-### 💬 Let's Connect
-
-<a href="https://github.com/mohammadho3einhashemii">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br><br>
-
-*Always learning, experimenting, and building.* 🚀
-
-</div>
